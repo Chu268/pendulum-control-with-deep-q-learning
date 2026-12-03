@@ -1,0 +1,9 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+tensorflow
+imageio
+pillow
+ipython
+gym[classic_control]==0.17.3
